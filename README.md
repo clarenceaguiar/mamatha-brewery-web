@@ -18,13 +18,6 @@ Full-stack sociotechnical web application built with **C# / .NET**, **React**, a
 
 ---
 
-### 🚀 Live Application & Access
-
-* **Landing Page:** [mamathabrewery.app](https://mamathabrewery.app)
-* **Internal Portal:** [mamathabrewery.app/login](https://mamathabrewery.app/login) *(Requires authenticated credentials)*
-
----
-
 ### 📂 Repository Structure & Documentation
 
 * **[Source Code (`codigo-fonte/`)](codigo-fonte/README.md)** — Backend API, frontend application, and database scripts.
