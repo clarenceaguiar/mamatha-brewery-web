@@ -1,0 +1,110 @@
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-height: 90vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.modalTitle {
+    font-size: 1.5rem;
+    color: #333;
+    margin: 0;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #999;
+    padding: 5px;
+    transition: color 0.2s;
+}
+
+.closeButton:hover {
+    color: #333;
+}
+
+.modalBody {
+    flex-grow: 1;
+}
+
+.estoqueOk {
+    padding: 20px;
+    background-color: #e6ffed;
+    color: #2f855a;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.estoqueTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.estoqueTable th,
+.estoqueTable td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.estoqueTable th {
+    background-color: #f7f7f7;
+    color: #555;
+    font-weight: 600;
+}
+
+.estoqueTable tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.critico {
+    background-color: #fef2f2;
+    color: #991b1b;
+    font-weight: 500;
+}
+
+.alertIcon {
+    margin-right: 8px;
+    color: #f59e0b;
+    vertical-align: middle;
+}
+
+.quantidadeValue {
+    font-weight: 700;
+    color: #dc2626; 
+}
+
+.alignRight {
+    text-align: right;
+}

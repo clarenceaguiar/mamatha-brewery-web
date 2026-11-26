@@ -1,0 +1,57 @@
+.toast {
+  position: fixed; /* Fica fixo na tela */
+  bottom: 20px; /* A 20px da parte inferior */
+  right: 20px; /* A 20px da direita */
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  color: var(--cor-branco);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 2000; /* Garante que fique acima de outros elementos */
+
+  /* Animação de entrada */
+  animation: slideIn 0.3s ease-out;
+}
+
+.toast p {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Estilos para os tipos de toast */
+.success {
+  background-color: var(--cor-primaria); /* Verde para sucesso */
+}
+
+.error {
+  background-color: #dc3545; /* Vermelho para erro */
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  color: var(--cor-branco);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.closeButton:hover {
+  opacity: 1;
+}
+
+/* Animação keyframes */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

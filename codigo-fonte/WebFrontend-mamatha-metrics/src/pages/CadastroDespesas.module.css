@@ -1,0 +1,80 @@
+@import "./ProductListPage.module.css";
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.formRow {
+  display: flex;
+  gap: 1rem;
+}
+
+.formRow input,
+.formRow select {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.saveButton {
+  align-self: center;
+  margin-top: 1rem;
+  padding: 0.75rem 2rem;
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.saveButton:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.textareaGroup {
+  position: relative;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.inputGroup label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.inputGroup textarea {
+  width: 100%;
+  min-height: 25px;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 4px;
+  resize: vertical;
+  padding-bottom: 25px;
+}
+
+.charCounter {
+  position: absolute;
+  bottom: 12px;
+  right: 15px;
+  font-size: 0.75rem;
+  color: #888;
+  user-select: none;
+}

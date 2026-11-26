@@ -1,0 +1,34 @@
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 2rem;
+}
+
+/* Botões genéricos que podem ser reutilizados */
+.modalActions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btnPrimary {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+}
+
+.btnPrimary:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.btnSecondary {
+  background-color: var(--cor-cinza-claro);
+  color: var(--cor-cinza-escuro);
+}
+
+.btnSecondary:hover {
+  background-color: #d3d9df;
+}

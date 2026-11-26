@@ -1,0 +1,84 @@
+.editExpenseForm h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: var(--cor-preto);
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--cor-primaria);
+  box-shadow: 0 0 0 2px rgba(1, 151, 44, 0.2);
+}
+
+.formGroup.hasError input {
+    border-color: #e3342f; 
+}
+
+.errorMessage {
+    color: #e3342f; 
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 2rem;
+}
+
+.modalActions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btnPrimary {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+}
+
+.btnPrimary:hover {
+  &:not([disabled]) {
+      background-color: var(--cor-primaria-hover);
+  }
+}
+
+.btnPrimary:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.btnSecondary {
+  background-color: var(--cor-cinza-claro);
+  color: var(--cor-cinza-escuro);
+}
+
+.btnSecondary:hover {
+  background-color: #d3d9df;
+}

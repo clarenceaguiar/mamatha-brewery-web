@@ -1,0 +1,52 @@
+.insumosTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.insumosTable th,
+.insumosTable td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+
+.insumosTable thead tr {
+  background-color: var(--cor-cinza-claro);
+  color: var(--cor-preto);
+  font-weight: 600;
+}
+
+.insumosTable tbody tr:nth-of-type(even) {
+  background-color: #f8f9fa;
+}
+
+.insumosTable tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.descricaoCell {
+    max-width: 250px; 
+    white-space: normal !important;
+    word-wrap: break-word;
+    overflow: hidden;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.actionButtons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: var(--cor-cinza-escuro);
+  transition: color 0.2s ease;
+}
+
+.actionButtons button:hover {
+  color: var(--cor-primaria);
+}

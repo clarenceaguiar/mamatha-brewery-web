@@ -1,0 +1,64 @@
+@import './ProductListPage.module.css';
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formRow {
+  display: flex;
+  gap: 1rem;
+}
+
+.formRow input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.saveButton {
+  align-self: center;
+  margin-top: 1rem;
+  padding: 0.75rem 2rem;
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.saveButton:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+/* Para envolver o input e o erro juntos */
+.inputGroup {
+    display: flex;
+    flex-direction: column; /* Coloca o input e o erro em coluna */
+    flex: 1; /* Permite que o grupo ocupe o espaço na linha */
+}
+
+/* Garante que o input preencha o inputGroup */
+.inputGroup input {
+    width: 100%;
+}
+
+/* Estilo para a mensagem de erro */
+.errorMessage {
+    color: var(--cor-erro, #e34a4a);
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+    padding-left: 0.5rem;
+    font-weight: 500;
+    min-height: 1.2rem;
+}
+
+.hidden {
+    visibility: hidden;
+}

@@ -1,0 +1,26 @@
+message: Please cite this software using these metadata.
+title: Mamatha Metrics
+authors:
+  - family-names: Silva Aguiar
+    given-names: Clarence
+  - family-names: Rodrigues Araújo
+    given-names: Douglas
+  - family-names: Cota da Fonseca
+    given-names: Estevão
+  - family-names: de Oliveira Mendonça
+    given-names: Gabriel
+  - family-names: de Oliveira Pinto
+    given-names: Gabriel
+  - family-names: Henrique Martins Pereira
+    given-names: Guilherme
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Lúcia da Silva
+    given-names: Soraia
+keywords:
+  - Cervejaria
+  - Métricas
+  - Software
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-2-e5-proj-empext-t2-mamatha-brewery.git
+version: 1.0.0
+date-released: 2025-11-23

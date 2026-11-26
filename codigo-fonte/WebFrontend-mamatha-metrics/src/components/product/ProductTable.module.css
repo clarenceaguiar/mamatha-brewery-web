@@ -1,0 +1,71 @@
+.productTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.productTable th,
+.productTable td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.productTable th {
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+  padding-right: 30px; 
+}
+
+.productTable th::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  margin-top: -8px;
+  border: 5px solid transparent;
+  opacity: 0.3;
+}
+
+.productTable th.ascending::after {
+  opacity: 1;
+  border-bottom-color: var(--cor-cinza-escuro);
+}
+
+.productTable th.descending::after {
+  opacity: 1;
+  border-top-color: var(--cor-cinza-escuro);
+}
+
+.productTable thead tr {
+  background-color: var(--cor-cinza-claro);
+  color: var(--cor-preto);
+  font-weight: 600;
+}
+
+.productTable tbody tr:nth-of-type(even) {
+  background-color: #f8f9fa;
+}
+
+.productTable tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.actionButtons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: var(--cor-cinza-escuro);
+  transition: color 0.2s ease;
+}
+
+.actionButtons button:hover {
+  color: var(--cor-primaria);
+}

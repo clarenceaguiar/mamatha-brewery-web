@@ -1,0 +1,98 @@
+.pageContainer {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--cor-branco);
+  border-radius: 12px;
+  box-shadow: var(--sombra-padrao);
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.pageHeader h1 {
+    font-size: 1.75rem;
+    color: var(--cor-preto);
+    margin-left: 145px
+}
+
+.leftControls {
+    min-width: 40px; 
+}
+
+.rightControls {
+    display: flex;
+    align-items: center;
+    gap: 1rem; 
+}
+
+.searchBox {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.searchInput {
+    padding: 0.5rem 0.5rem 0.5rem 0.5rem; 
+    border: 1px solid var(--cor-borda);
+    border-radius: 20px;
+    font-size: 1rem;
+    width: 175px; 
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchInput:focus {
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px rgba(var(--cor-primaria-rgb), 0.2); 
+    outline: none;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.backButton,
+.addButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.backButton:hover,
+.addButton:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.centeredMessage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  font-size: 1.5rem;
+  color: var(--cor-cinza-escuro);
+}
+
+.errorMessage {
+  color: #dc3545; /* Vermelho para erros */
+}
